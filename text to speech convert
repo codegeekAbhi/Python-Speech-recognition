@@ -1,7 +1,6 @@
-# for Converting Text To Speech
-from gtts import gTTS
- 
- 
-note = gTTS(text="hello freinds how are you", lang='en')
-note.save("record2.mp3")
-print("Text Converted Successfully ")
+"""Original text-to-speech entry point."""
+import sys
+from speech import entry
+
+if __name__ == "__main__":
+    entry(["speak", *sys.argv[1:]])
